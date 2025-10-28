@@ -32,7 +32,7 @@ To train Agamotto, modify the training script as needed:
 2. Run the training script:
 
 ```bash
-sh scripts/train/train_phi.sh
+sh scripts/train/pretrain.sh
 ```
 ```bash
 sh scripts/train/finetune.sh
